@@ -1,0 +1,3 @@
+with open('.env.local', 'w') as f:
+    f.write('NEXT_PUBLIC_MAIN_WALLET_ADDRESS_EVM=0xeC73fe6d33a2646C668ff68AACA3754b89b8f5d0\n')
+    f.write('NEXT_PUBLIC_MAIN_WALLET_ADDRESS_TRON=TMYXpsUBWPZEYQprQeRUbzp3oDdLS1HHqd\n')
