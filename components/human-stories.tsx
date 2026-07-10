@@ -25,7 +25,7 @@ export default function HumanStories() {
   };
 
   return (
-    <section className="py-20 md:py-32 bg-white">
+    <section className="py-12 md:py-32 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div
@@ -47,7 +47,7 @@ export default function HumanStories() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid grid-cols-1 md:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8"
         >
           {HUMAN_STORIES.map((story, index) => (
             <motion.div

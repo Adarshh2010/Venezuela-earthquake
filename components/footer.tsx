@@ -6,9 +6,9 @@ import { Mail, Globe } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="bg-black text-white py-16 md:py-20">
+    <footer className="bg-black text-white py-12 md:py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 mb-12">
           {/* Brand */}
           <div>
             <div className="bg-white inline-block rounded-xl p-2 mb-4">

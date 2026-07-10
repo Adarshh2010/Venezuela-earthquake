@@ -29,7 +29,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="bg-white">
-      <body className="antialiased bg-white">
+      <body className="antialiased bg-white overflow-x-hidden">
         <LenisProvider>
           {children}
           {process.env.NODE_ENV === 'production' && <Analytics />}

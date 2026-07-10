@@ -40,7 +40,7 @@ export default function DonationSection() {
   };
   return (
     <>
-      <section id="donate" className="py-20 md:py-32 bg-gradient-to-b from-white to-gray-50">
+      <section id="donate" className="py-12 md:py-32 bg-gradient-to-b from-white to-gray-50">
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Section Header */}
           <motion.div

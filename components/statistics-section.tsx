@@ -57,7 +57,7 @@ export default function StatisticsSection() {
   };
 
   return (
-    <section ref={ref} className="py-20 md:py-32 bg-white">
+    <section ref={ref} className="py-12 md:py-32 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div
@@ -80,13 +80,13 @@ export default function StatisticsSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
         >
           {STATISTICS.map((stat, index) => (
             <motion.div
               key={index}
               variants={itemVariants}
-              className="p-8 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
+              className="p-6 md:p-8 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
             >
               <div className="flex flex-col gap-3">
                 <StatCounter value={stat.value} inView={inView} />

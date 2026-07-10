@@ -31,7 +31,7 @@ export default function ContactCard() {
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true }}
-      className="grid grid-cols-1 md:grid-cols-3 gap-8"
+      className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8"
     >
       {TEAM_MEMBERS.map((member, index) => (
         <motion.div

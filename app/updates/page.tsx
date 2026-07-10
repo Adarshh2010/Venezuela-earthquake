@@ -15,13 +15,13 @@ export default function UpdatesPage() {
       <Navbar />
       <main className="bg-white">
         {/* Hero Section */}
-        <section className="pt-32 md:pt-40 pb-16 md:pb-20 bg-gradient-to-b from-white to-gray-50">
+        <section className="pt-24 md:pt-40 pb-10 md:pb-20 bg-gradient-to-b from-white to-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-6">
-                Latest Updates
+              <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-black mb-4 md:mb-6">
+                Relief Updates
               </h1>
-              <p className="text-lg md:text-2xl text-gray-600 leading-relaxed">
+              <p className="text-base md:text-2xl text-gray-600 leading-relaxed">
                 Stay informed with real-time reports from our field operations, medical teams, and
                 coordination centers across affected regions.
               </p>
@@ -30,7 +30,7 @@ export default function UpdatesPage() {
         </section>
 
         {/* Updates Grid */}
-        <section className="py-16 md:py-24 bg-white">
+        <section className="py-12 md:py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             {/* Filters */}
             <div className="mb-12 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between">

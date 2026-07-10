@@ -60,11 +60,11 @@ export default function CertificatePage() {
       <div className="absolute top-20 left-10 w-96 h-96 bg-red-accent/10 rounded-full filter blur-[100px] z-0 pointer-events-none" />
       <div className="absolute bottom-20 right-10 w-96 h-96 bg-blue-500/10 rounded-full filter blur-[100px] z-0 pointer-events-none" />
       
-      <div className="z-10 flex-shrink-0">
+      <div className="z-50 relative flex-shrink-0">
         <Navbar />
       </div>
       
-      <div className="flex-grow flex items-center justify-center py-24 px-4 sm:px-6 relative z-10">
+      <div className="flex-grow flex items-center justify-center py-16 md:py-24 px-4 sm:px-6 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -72,8 +72,8 @@ export default function CertificatePage() {
           className="w-full max-w-3xl bg-white/80 backdrop-blur-xl border border-white/50 rounded-2xl p-8 md:p-14 shadow-2xl"
         >
           <div className="text-center mb-10">
-            <h1 className="text-4xl md:text-5xl font-extrabold text-black mb-5 tracking-tight">Get Your Donation Certificate</h1>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+            <h1 className="text-3xl md:text-5xl font-extrabold text-black mb-5 tracking-tight">Get Your Donation Certificate</h1>
+            <p className="text-base md:text-lg text-gray-600 max-w-xl mx-auto leading-relaxed">
               Thank you for contributing to this disaster relief. Your generous donation helps many families get out of this trauma and rebuild their lives. Request a digital certificate of your impact below.
             </p>
           </div>

@@ -25,7 +25,7 @@ export default function TimelineSection() {
   };
 
   return (
-    <section className="py-20 md:py-32 bg-white">
+    <section className="py-12 md:py-32 bg-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div

@@ -27,8 +27,8 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-      {/* Background Image with Overlay */}
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16 md:pt-20">
+      {/* Background with parallax effect */}
       <div
         className="absolute inset-0 z-0 bg-cover bg-center"
         style={{
@@ -56,9 +56,11 @@ export default function HeroSection() {
         className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10"
       >
         {/* Headline */}
-        <motion.h1
-          variants={itemVariants}
-          className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4 leading-tight text-balance"
+        <motion.h1 
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-4 leading-tight text-balance"
         >
           {HERO_CONTENT.headline}
         </motion.h1>
