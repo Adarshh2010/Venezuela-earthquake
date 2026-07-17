@@ -5,7 +5,7 @@ export const HERO_CONTENT = {
   headline: 'Venezuela Needs Our Help Now',
   subheadline: 'Twin earthquakes on June 24, 2026, devastated Venezuela. 3,535 lives lost. 16,740 injured. Thousands still missing.',
   heroImage: '/images/damage-1.jpg',
-  narrative: 'On June 24, 2026, twin earthquakes struck Venezuela—magnitude 7.2 and 7.5—collapsing 60,000 buildings in seconds. 3,535 people dead. 16,740 injured. 17,854 left homeless. Families are desperately searching for missing loved ones. Children sleep in emergency shelters. Hospitals are overwhelmed. But in this darkness, there is light—rescue teams work 24/7 pulling survivors from rubble, doctors perform emergency surgeries with limited supplies, and 80 community shelters provide hope to displaced families. The UN estimates $50 million is needed for immediate relief. Your donation directly funds rescue operations, medical treatment, shelter, and food. This is not about charity. This is about survival. This is about humanity.',
+  narrative: 'On June 24, 2026, twin earthquakes struck Venezuela—magnitude 7.2 and 7.5—collapsing 60,000 buildings in seconds. 3,535 people dead. 16,740 injured. 17,854 left homeless. Families[...]
 };
 
 export const STATISTICS = [
@@ -53,7 +53,7 @@ export const TEAM_MEMBERS = [
     },
   },
   {
-    name: 'Hrishi Sehdeva',
+    name: 'Hrishi Sahadevan',
     role: 'Director of Fundraising',
     email: 'Go@goskywalker.in',
     bio: 'Mobilizing resources and building partnerships for maximum impact.',
@@ -81,7 +81,7 @@ export const UPDATES = [
     date: 'July 6, 2026',
     source: 'Reuters',
     description:
-      'Venezuelan authorities confirm 3,535 deaths from the June 24 earthquakes. Search and rescue teams continue operations as hope fades for missing survivors. 16,740 confirmed injured receiving care in overwhelmed medical facilities.',
+      'Venezuelan authorities confirm 3,535 deaths from the June 24 earthquakes. Search and rescue teams continue operations as hope fades for missing survivors. 16,740 confirmed injured receiving[...]
     image: '/images/damage-2.jpg',
   },
   {
@@ -89,7 +89,7 @@ export const UPDATES = [
     date: 'July 5, 2026',
     source: 'UN OCHA',
     description:
-      'United Nations Office for Coordination of Humanitarian Affairs issues urgent $50 million appeal for immediate relief. Funds to support medical care, shelter, water, and sanitation for 60,000+ people affected.',
+      'United Nations Office for Coordination of Humanitarian Affairs issues urgent $50 million appeal for immediate relief. Funds to support medical care, shelter, water, and sanitation for 60,00[...]
     image: '/images/damage-3.jpg',
   },
   {
@@ -97,7 +97,7 @@ export const UPDATES = [
     date: 'July 4, 2026',
     source: 'UN OCHA',
     description:
-      'Emergency shelter network established in Caracas and La Guaira region. Families receiving meals, medical screening, and psychological first aid. Children\'s education programs launched to help process trauma.',
+      'Emergency shelter network established in Caracas and La Guaira region. Families receiving meals, medical screening, and psychological first aid. Children\'s education programs launched to [...]
     image: '/images/damage-4.jpg',
   },
   {
@@ -105,7 +105,7 @@ export const UPDATES = [
     date: 'July 3, 2026',
     source: 'WHO',
     description:
-      'Major hospitals treating 16,740 injured patients with limited resources. Emergency surgeries ongoing. Critical supply shortages of antibiotics, surgical equipment, and blood supplies. International medical teams deployed to assist.',
+      'Major hospitals treating 16,740 injured patients with limited resources. Emergency surgeries ongoing. Critical supply shortages of antibiotics, surgical equipment, and blood supplies. Inte[...]
     image: '/images/damage-5.jpg',
   },
   {
@@ -113,7 +113,7 @@ export const UPDATES = [
     date: 'July 2, 2026',
     source: 'UNICEF',
     description:
-      'Clean water distribution centers operational. UNICEF reports 50,000+ people now have access to potable water. Disease prevention programs underway to stop potential cholera and typhoid outbreaks.',
+      'Clean water distribution centers operational. UNICEF reports 50,000+ people now have access to potable water. Disease prevention programs underway to stop potential cholera and typhoid out[...]
     image: '/images/hero-1.jpg',
   },
   {
@@ -121,7 +121,7 @@ export const UPDATES = [
     date: 'July 1, 2026',
     source: 'ReliefWeb',
     description:
-      'Structural engineers assess earthquake damage. 60,000 buildings destroyed or severely compromised. 17,854 people rendered homeless. Reconstruction timeline: 18-24 months. International construction support requested.',
+      'Structural engineers assess earthquake damage. 60,000 buildings destroyed or severely compromised. 17,854 people rendered homeless. Reconstruction timeline: 18-24 months. International con[...]
     image: '/images/hero-2.jpg',
   },
   {
@@ -129,7 +129,7 @@ export const UPDATES = [
     date: 'June 30, 2026',
     source: 'IFRC',
     description:
-      'International Federation of Red Cross establishes mental health centers. Over 1,200 trained counselors providing support to earthquake survivors. Priority given to children and families who lost loved ones.',
+      'International Federation of Red Cross establishes mental health centers. Over 1,200 trained counselors providing support to earthquake survivors. Priority given to children and families wh[...]
     image: '/images/medical-1.jpg',
   },
   {
@@ -137,7 +137,7 @@ export const UPDATES = [
     date: 'June 29, 2026',
     source: 'UN OCHA',
     description:
-      'Heavy machinery and specialized teams begin clearing 2.3 million metric tons of debris. Operation expected to take 4-6 months. Recovery teams continue searching for missing persons in affected zones.',
+      'Heavy machinery and specialized teams begin clearing 2.3 million metric tons of debris. Operation expected to take 4-6 months. Recovery teams continue searching for missing persons in affe[...]
     image: '/images/medical-2.jpg',
   },
   {
@@ -145,7 +145,7 @@ export const UPDATES = [
     date: 'June 28, 2026',
     source: 'WFP',
     description:
-      'World Food Programme scales up operations. 80,000+ people facing severe food shortages due to supply chain disruption. Emergency food distribution centers providing meals to 20,000+ daily. Malnutrition concerns rising.',
+      'World Food Programme scales up operations. 80,000+ people facing severe food shortages due to supply chain disruption. Emergency food distribution centers providing meals to 20,000+ daily.[...]
     image: '/images/medical-3.jpg',
   },
   {
@@ -153,7 +153,7 @@ export const UPDATES = [
     date: 'June 27, 2026',
     source: 'Reuters',
     description:
-      'Red Cross launches missing persons registry. Families search for 400+ individuals unaccounted for 72 hours after earthquakes. DNA identification centers established. International assistance in identification process ongoing.',
+      'Red Cross launches missing persons registry. Families search for 400+ individuals unaccounted for 72 hours after earthquakes. DNA identification centers established. International assistan[...]
     image: '/images/medical-4.jpg',
   },
   {
@@ -161,7 +161,7 @@ export const UPDATES = [
     date: 'June 26, 2026',
     source: 'UNICEF',
     description:
-      'Most school buildings damaged or destroyed. 150,000 children displaced from education. Emergency learning centers established in shelters. UNICEF provides educational materials and teacher support.',
+      'Most school buildings damaged or destroyed. 150,000 children displaced from education. Emergency learning centers established in shelters. UNICEF provides educational materials and teacher[...]
     image: '/images/medical-5.jpg',
   },
   {
@@ -169,7 +169,7 @@ export const UPDATES = [
     date: 'June 25, 2026',
     source: 'AFP',
     description:
-      'Major aftershocks trigger building collapses in already damaged structures. 23 additional deaths recorded from secondary collapses. Emergency services redeploy to newly affected areas as rescue operations intensify.',
+      'Major aftershocks trigger building collapses in already damaged structures. 23 additional deaths recorded from secondary collapses. Emergency services redeploy to newly affected areas as r[...]
     image: '/images/people-1.jpg',
   },
 ];
@@ -179,19 +179,19 @@ export const HUMAN_STORIES = [
   {
     name: 'Maria Elena García',
     location: 'Los Andes Region',
-    story: '"I lost everything in seconds—my home, my shop, my sense of security. But when the relief workers arrived with medical aid and shelter, I realized I wasn\'t alone. Today, with your support, I\'m rebuilding not just my home, but my future. I\'ve begun helping other families—that\'s how we heal together."',
+    story: '"I lost everything in seconds—my home, my shop, my sense of security. But when the relief workers arrived with medical aid and shelter, I realized I wasn\'t alone. Today, with your [...]
     image: '/images/people-2.jpg',
   },
   {
     name: 'Diego Reyes Martínez',
     location: 'Central Valley',
-    story: '"Trapped for 72 hours under concrete and darkness. I heard rescuers calling. They never gave up on me. The emergency medical care saved my leg. Every day I see the volunteer team, I remember—this is what solidarity looks like. Your donation directly funded the equipment that rescued me and hundreds like me."',
+    story: '"Trapped for 72 hours under concrete and darkness. I heard rescuers calling. They never gave up on me. The emergency medical care saved my leg. Every day I see the volunteer team, I r[...]
     image: '/images/people-3.jpg',
   },
   {
     name: 'Rosa Santos Mendoza',
     location: 'Mountain Communities',
-    story: '"As a teacher, I\'ve always helped my community. After the earthquake, I organized families into distribution centers. Your contributions mean I can feed 400+ children daily and help them process trauma through education. When a child smiles again, I know this relief work has a heartbeat—a real, living purpose."',
+    story: '"As a teacher, I\'ve always helped my community. After the earthquake, I organized families into distribution centers. Your contributions mean I can feed 400+ children daily and help [...]
     image: '/images/people-4.jpg',
   },
 ];
